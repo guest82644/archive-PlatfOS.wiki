@@ -6,6 +6,9 @@ Welcome to the archive-PlatfOS wiki!
 
 archive PlatfOS version
 
+PlatfOS 0.3 : 
+[PlatfOSv0.3.zip](https://github.com/user-attachments/files/15936649/PlatfOSv0.3.zip)
+
 PlatfOS 0.2.1 Pre-Beta : 
 [PlatfOSv0.2.1.zip](https://github.com/user-attachments/files/15833368/PlatfOSv0.2.1.zip)
 
